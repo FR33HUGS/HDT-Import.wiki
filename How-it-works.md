@@ -1,0 +1,1 @@
+HDT Import copy's the data from https://hsreplay.net/games/mine/ parses it, and then automatically enters each match's info into Hearthstone Deck Tracker.
