@@ -34,7 +34,7 @@ Starts importing.  HDT Import will remember games which it has already imported 
 **Clear History:**
 This will delete the GamesHistory.txt file, allowing HDT Import to import games previously imported to HDT.
 
-**T_his does not remove and match history form HDT, and running HDT Import again will create duplicate matched in HDT unless the previous ones were manually deleted._
+**_This does not remove and match history form HDT, and running HDT Import again will create duplicate matched in HDT unless the previous ones were manually deleted._
 
 # Data imported by HDT Import:
 
