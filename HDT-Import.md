@@ -4,7 +4,7 @@ The main reason for me writing this was to create a quick way to enter matches s
 
 # **Requirements:**
 
-AHK: AutoHotkey,  https://www.autohotkey.com/
+AHK: AutoHotkey,  https://www.autohotkey.com
 Google Chrome (I wrote this for use with google chrome, if enough people ask for compatibility with another browser, it's simple enough to add.)
 
 # **Instructions:**
