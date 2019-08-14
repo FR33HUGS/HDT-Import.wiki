@@ -14,9 +14,9 @@ Google Chrome (I wrote this for use with google chrome, if enough people ask for
 
 2.  Open Hearthstone Deck Tracker.
 
-3.  Run "HDT Import.exe"
+3.  In HDT:  Goto options > settings and uncheck "show news bar"
 
-Note:  "hdtd.bmp" & "hdtd2.bmp" MUST be in the same directory as "HDT Import.exe"
+4.  Run "HDT Import.exe"
 
 # **Menu/Options:**
 
